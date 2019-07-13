@@ -16,4 +16,9 @@ Here I'll try to explain how to use GPL.
 
 By the way you can use it from terminal.
 For example: `python3 GPL.py -access=xxx -user_id=123`
+
+***
+
+VK User Access Token is string which length is 85 symbols.  
+It begins from `"access_token="` ***(without '=')*** to `&`
     
