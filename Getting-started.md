@@ -13,9 +13,6 @@ Here I'll try to explain how to use GPL.
 5. Write `python3 GPL.py` .
 6. Follow instructions.
 
-By the way, you can use it from terminal.
-For example: `python3 GPL.py -access=xxx -user_id=123`
-
 ***
 
 VK User Access Token is string which length is 85 symbols.  
