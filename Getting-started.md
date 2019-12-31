@@ -2,7 +2,7 @@ Welcome to the GPL wiki!
 
 ***
 
-Here I'll try to explain how to use GPL.
+Here I'll try to explain how to use GPL.  
 There're 2 ways:
 A) Use my bot [Lord Zalgo](https://vk.com/zalgocy)
 
