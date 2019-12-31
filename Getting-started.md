@@ -3,7 +3,10 @@ Welcome to the GPL wiki!
 ***
 
 Here I'll try to explain how to use GPL.
+There're 2 ways:
+A) Use my bot [Lord Zalgo](https://vk.com/zalgocy)
 
+B) Manually:
 1. Download python 3.x.x from https://www.python.org/ (and install).
 2. Download or clone script. (and unzip it, if downloaded).
 3. Configure **Config.py**:
